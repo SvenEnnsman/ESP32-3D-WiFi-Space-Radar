@@ -12,7 +12,7 @@
 
 ### 🚀 Get the Firmware Package / Firmware-Paket herunterladen
 
-👉 **[Download Full Firmware Bundle (Master + Satellite `.merged.bin` + Guide)](https://DEIN-SHOP-LINK-HIER)**
+
 
 *(Includes pre-compiled `.merged.bin` files – flash in 30 seconds directly in Chrome/Edge without Arduino IDE!)*
 
@@ -24,7 +24,8 @@
 
 | 3D Raycasting & Furniture Attenuation | 2D Floorplan, Zones & Live Oscilloscope |
 | :---: | :---: |
-| ![3D View](screenshots/3d_view.png) | ![2D View](screenshots/2d_view.png) |
+<img width="3742" height="1806" alt="Screenshot 2026-12-21 234946" src="https://github.com/user-attachments/assets/e79978fb-e156-45f4-b167-3f856bdd9f45" />
+<img width="3788" height="1826" alt="Screenshot 2026-12-21 234916" src="https://github.com/user-attachments/assets/7e820ff5-130d-45dd-a950-d9bcb3eea26e" />
 
 ---
 
