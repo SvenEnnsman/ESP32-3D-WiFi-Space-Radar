@@ -55,13 +55,6 @@
 * **Optional Display:** 1x I2C LCD 16x2 (`0x27` or `0x3F` -> `SDA: GPIO 21`, `SCL: GPIO 22`)
 * **Optional Satellites:** 1–8x ESP32 boards (USB power only, no display required)
 
----
-
-## 💬 Beta Testing, Feedback & Support
-
-* Found a bug, tested a new ESP32 board (S3/C3/WROOM), or have an idea for **V3**?  
-  👉 Open an **[Issue](../../issues)** or start a **[Discussion](../../discussions)** right here on GitHub!
-* **Support this project:** If you like this project, feel free to leave a ⭐ **Star** at the top right!
 
 ---
 
